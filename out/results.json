@@ -1,0 +1,1 @@
+{"scenarios": 1000, "collision_free": 999, "collision_free_pct": 99.90, "control_rate_hz": 20, "sim_seconds_each": 60, "steps": 1200000, "microseconds_per_step": 2.10, "mean_speed_mps": 20.95, "lane_changes": 1115, "worst_lane_keep_error_m": 0.059}
